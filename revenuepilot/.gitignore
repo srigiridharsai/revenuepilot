@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+src/App.jsx.before-api.bak
+connect_revenuepilot_api.py
